@@ -1,0 +1,335 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+}
+
+header{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    padding: 4% 0 2% 0;
+}
+
+header img{
+    width: 11%;
+    height: 11vh;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 7%;
+    /* background-color: orangered; */
+    height: 20vh;
+    width: 100%;
+    
+}
+
+h2{
+    margin-bottom: 1%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h4{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* background-color: green; */
+    padding: 2% 0;
+
+    
+}
+
+
+form input{
+    width: 60%;
+    height: 4vh;
+    border: 2px solid gray;
+}
+
+ input[type="text"]{
+    padding-left: 1%;
+ }
+
+
+ input[type="text"]:focus{
+    border: none;
+    outline: 2px solid rgb(255, 202, 86);
+    background-color: white;
+}
+
+
+form p{
+    margin-top: 5%;
+    font-family: Arial,  sans-serif;
+    font-size: 0.9rem;
+    
+}
+
+
+
+form input[type="submit"]{
+    margin-top: 3%;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    background-color: rgb(231, 158, 0);
+    color: white;
+    font-size: 1rem;
+    
+}
+
+form input[type="submit"]:active{
+    background-color: rgb(194, 133, 0);
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    height: auto;
+    padding: 2% 0;
+}
+
+footer p{
+    padding: 0.3% 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+@media (min-width:912px) and (max-width: 959px){
+    header img{
+        width: 22%;
+        height: 11vh;
+    }
+
+       header{
+        /* background-color: green; */
+        height: auto;
+        padding: 5% 0 5% 0;
+    }
+
+    h2{
+        font-size: 2.5rem;
+    }
+
+    h4{
+        font-size: 1.8rem;
+    }
+
+    
+
+    form input::placeholder{
+        font-size: 1.3rem;
+    }
+
+    form input[type="text"]{
+        width: 56%;
+        background-color: white;
+    }
+
+    form input[type="submit"]{
+        width: 56%;
+        font-size: 1.6rem;
+        border-radius: 30px;
+    }
+
+    form p{
+        font-size: 1.4rem;
+    }
+
+    footer{
+        font-size: 1.2rem;
+        padding-top: 5%;
+        /* background-color: green; */
+    }
+}
+
+
+@media(min-width: 768px) and (max-width: 911px){
+    form{
+        padding: 3% 0;
+        
+    }
+
+    header{
+        /* background-color: green; */
+        height: auto;
+        padding: 5% 0 5% 0;
+    }
+
+    header img{
+        width: 22%;
+        height: 11.8vh;
+    }
+
+    h2{
+        font-size: 1.9rem;
+    }
+
+    h4{
+        font-size: 1.3rem;
+    }
+
+
+    form input::placeholder{
+        font-size: 1rem;
+    }
+
+    form input[type="submit"]{
+        font-size: 1.4rem;
+        width: 48%;
+    }
+
+    form input[type="text"]{
+        width: 48%;
+        background-color: white;
+    }
+
+
+    form p{
+        font-size: 1.2rem;
+    }
+
+    footer{
+        font-size: .9rem;
+        padding: 4% 0 0 0;
+    }
+}
+
+@media (min-width:960px) and (max-width:1032px){
+    header{
+        /* background-color: green; */
+       padding: 4% 0 5% 0;
+        height: auto;
+    }
+
+    header img{
+        width: 22%;
+        height: 10.9vh;
+    }
+
+    h2{
+        font-size: 2.5rem;
+        margin-top: 0.5%;
+    }
+
+    h4{
+        font-size: 1.9rem;
+    }
+
+    form input::placeholder{
+        font-size: 1.2rem;
+    }
+
+    form input[type="text"]{
+        width: 60%;
+        background-color: white;
+    }
+
+    form input[type="submit"]{
+        width: 60%;
+        border-radius: 30px;
+        font-size: 1.8rem;
+    }
+
+    form p{
+        font-size: 1.5rem;
+    }
+
+    footer{
+        font-size: 1.1rem;
+        margin-top: 0.8%;
+    }
+
+    footer p{
+        margin-top: 0.2%;
+    }
+}
+
+
+
+
+
+@media (min-width: 360px) and (max-width: 440px){
+    form{
+        padding: 6% 0 4% 0;
+        /* background-color: green; */
+    }
+
+    form p{
+        font-size: 0.7rem;
+    }
+
+    form input::placeholder{
+        font-size: 0.8rem;
+    }
+
+
+    form input[type="text"]{
+        width: 70%;
+        height: auto;
+        padding: 2% 0;
+        background-color: white;
+    }
+
+    form input[type="submit"]{
+        width: 70%;
+        height: auto;
+        padding: 1.9% 0;
+        margin-top: 3%;
+        font-size: 1.2rem;
+    }
+
+    h2{
+        font-size: 1.2rem;
+    }
+
+    h4{
+        font-size: 0.9rem;
+    }
+
+
+
+    footer{
+        padding: 5% 0;
+        font-size: 0.6rem;
+    }
+
+
+    header img{
+    width: 23%;
+    height: 9vh;
+}
+
+header{
+    /* background-color: green; */
+    padding: 5% 0 5% 0;
+}
+
+
+
+}
