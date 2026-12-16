@@ -8,6 +8,16 @@ body{
     background-color: white;
 }
 
+.demo-banner{
+    background-color: #fef3c7;
+    color: #78350f;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 1% 2%;
+}
+
 header{
     background-color: white;
     display: flex;
@@ -21,6 +31,7 @@ header{
 header img{
     width: 11%;
     height: 11vh;
+    object-fit: contain;
 }
 
 main{
@@ -71,7 +82,7 @@ form input{
 
  input[type="text"]:focus{
     border: none;
-    outline: 2px solid rgb(255, 202, 86);
+    outline: 2px solid rgb(129, 140, 248);
     background-color: white;
 }
 
@@ -90,14 +101,14 @@ form input[type="submit"]{
     border-radius: 20px;
     outline: none;
     border: none;
-    background-color: rgb(231, 158, 0);
+    background-color: rgb(79, 70, 229);
     color: white;
     font-size: 1rem;
     
 }
 
 form input[type="submit"]:active{
-    background-color: rgb(194, 133, 0);
+    background-color: rgb(67, 56, 202);
 }
 
 footer{

@@ -1,8 +1,8 @@
-# Sign-In Form Practice — Amazon-style UI
+# Sign-In Form Practice — Sign-In UI Demo
 
-> A responsive sign-in form built with pure HTML and CSS, inspired by the look of Amazon's login screen.
+> A responsive sign-in form UI built with pure HTML and CSS as a front-end practice project. Demo only.
 
-[![Live Website](https://img.shields.io/badge/Live%20Website-Visit%20Site-FF9900?style=for-the-badge&logo=githubpages&logoColor=white)](https://pushkardwivedi730-hub.github.io/signin-form-practice/)
+[![Live Website](https://img.shields.io/badge/Live%20Website-Visit%20Site-4F46E5?style=for-the-badge&logo=githubpages&logoColor=white)](https://pushkardwivedi730-hub.github.io/signin-form-practice/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -19,9 +19,9 @@
 
 ## 📖 About the Project
 
-This is a **front-end practice project** that recreates the look and feel of a modern
-sign-in screen. The page contains a logo header, a single "mobile number or email" field,
-a continue button, a terms/privacy notice and a simple footer.
+This is a **front-end practice project** that builds a simple, responsive
+sign-in screen UI. The page contains a logo header, a single sample text field,
+a submit button, a demo notice and a simple footer.
 
 The goal of the project is to practise **HTML form structure, CSS layout, focus states and
 responsive design**. It is a static demo — there is no backend, authentication or data storage.
@@ -31,11 +31,11 @@ responsive design**. It is a static demo — there is no backend, authentication
 ## ✨ Features
 
 - **Minimal sign-in layout** — logo, heading, input and button centred on the page
-- **Single username field** — accepts a mobile number or an email address
-- **HTML5 validation** — the field is marked `required` and uses an appropriate input mode
-- **Custom focus state** — yellow outline when the input is focused
-- **Rounded orange continue button** — with a darker pressed/active state
-- **Terms and privacy text** — styled below the form
+- **Single sample field** — plain text input used for layout practice
+- **HTML5 validation** — the field is marked `required`
+- **Custom focus state** — indigo outline when the input is focused
+- **Rounded submit button** — with a darker pressed/active state
+- **Demo notice text** — styled below the form
 - **Responsive design** — dedicated breakpoints for mobile, tablet and desktop widths
 - **Local logo asset** — the logo is stored in the repo instead of being hot-linked
 - **Separated CSS and JS** — `style.css` for styling and `javascript.js` linked for future logic
@@ -63,7 +63,7 @@ signin-form-practice/
 ├── style.css           # Layout, form styling and responsive rules
 ├── javascript.js       # Empty file, ready for future validation logic
 ├── images/
-│   └── logo.png        # Locally stored logo used in the header
+│   └── logo.svg        # Locally stored demo logo used in the header
 ├── .gitignore          # Files excluded from Git
 └── README.md           # Project documentation
 ```
@@ -74,10 +74,10 @@ signin-form-practice/
 
 | File | Description |
 | --- | --- |
-| `index.html` | The complete sign-in page: header logo, "Sign in or create account" heading, mobile/email input, continue button, terms notice and footer. Links `style.css` and `javascript.js`. |
+| `index.html` | The complete demo page: header logo, "Sign in (Demo)" heading, sample input, submit button, demo notice and footer. Links `style.css` and `javascript.js`. |
 | `style.css` | All page styles — CSS reset, flexbox centring, input focus ring, submit-button states, footer layout and responsive media queries. |
 | `javascript.js` | Currently empty. It is already linked from `index.html` so client-side validation or other behaviour can be added later. |
-| `images/logo.png` | Local copy of the sign-in logo so the header image loads reliably on GitHub Pages. |
+| `images/logo.svg` | Simple lock icon used as the demo logo so the header image loads reliably on GitHub Pages. |
 | `.gitignore` | Keeps dependencies, environment files, logs, build output and OS junk out of the repository. |
 | `README.md` | This documentation file. |
 
@@ -118,7 +118,7 @@ To view or change hosting settings: **Repository → Settings → Pages**.
 | What to change | Where |
 | --- | --- |
 | Heading, placeholder and button text | `index.html` |
-| Logo image | Replace `images/logo.png` |
+| Logo image | Replace `images/logo.svg` |
 | Colours and focus ring | `style.css` (`form input[type="submit"]` and `input[type="text"]:focus`) |
 | Responsive breakpoints | Media queries at the bottom of `style.css` |
 | Form submission behaviour | Add an `action`/`method` to `<form>` in `index.html` |
@@ -130,9 +130,8 @@ To view or change hosting settings: **Repository → Settings → Pages**.
 
 - This is a **static front-end practice project**. The form does not send data anywhere and
   does not create an account.
-- This project is **not affiliated with, endorsed by or connected to Amazon**.
-  The Amazon name and logo are trademarks of Amazon.com, Inc. They are used here only for
-  educational/practice purposes.
+- This is a generic UI demo and is **not affiliated with, endorsed by or connected to any company**.
+  All branding is generic.
 - Please do not use this page to collect real credentials.
 
 ---
